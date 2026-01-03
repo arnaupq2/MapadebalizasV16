@@ -25,5 +25,5 @@ If a 16-year-old can put this together in an afternoon, what could others with m
 
 ---*This software uses exclusively legal and public data sources (Open Data DGT).*
 
-IF YOU WANT TO USE THE MAP YOU NEED TO ENTER TO: 
+IF YOU WANT TO USE THE MAP YOU NEED TO ENTER TO: https://mapadebaliza.onrender.com
 Btw this project was done in 1h :)
